@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wikipedia Moderna - Discussão</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <a href="index.html"><img src="img/download.jpg" alt="Logo Wikipedia Moderna"></a>
+    </div>
+    <form class="search-form" action="#" method="get">
+      <label for="search" class="visually-hidden">Pesquisar na Wikipedia</label>
+      <input type="text" id="search" name="search" placeholder="Pesquisar...">
+      <button type="submit">🔍</button>
+    </form>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Página principal</a></li>
+      <li><a href="discussao.html">Discussão</a></li>
+      <li><a href="artigo.html">Artigo</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Discussões</h1>
+    <p>Aqui os leitores podem debater melhorias nos artigos e sugerir conteúdos.</p>
+
+    <section>
+      <h2>Comentário sobre "História da Internet"</h2>
+      <article>
+        <p><strong>Usuário1:</strong> Seria interessante adicionar mais detalhes sobre a ARPANET.</p>
+      </article>
+      <article>
+        <p><strong>Usuário2:</strong> Concordo, também faltou mencionar a contribuição da Tim Berners-Lee.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Adicionar novo comentário</h2>
+      <form action="#" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="comentario">Comentário:</label>
+        <textarea id="comentario" name="comentario" rows="4" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Wikipedia Moderna. Conteúdo fictício para estudo.</p>
+  </footer>
+
+</body>
+</html>
